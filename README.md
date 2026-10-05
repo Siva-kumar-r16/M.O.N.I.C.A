@@ -1,4 +1,4 @@
-# 🧠 M.O.N.I.C.A.
+# 🧠 M.O.N.I.C.A. 
 
 ### Multimodal Operational Neural Intelligence & Conversational Assistant
 
