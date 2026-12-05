@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# M.O.N.I.C.A. - container / hosted entrypoint
+echo "[M.O.N.I.C.A.] Starting..."
+if [ -f .env ] ; then set -o allexport; source .env; set +o allexport ; fi
+if [ "$SESSION1" ] ; then python3 multi_client.py ; else exec python3 -m pymonica ; fi

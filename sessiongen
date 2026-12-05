@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# M.O.N.I.C.A. - Personal AI Telegram Userbot
+
+bash resources/session/session.sh

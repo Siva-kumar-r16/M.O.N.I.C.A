@@ -1,5 +1,17 @@
-telethon==1.36.0
-httpx==0.27.2
-python-dotenv==1.0.1
-aiosqlite==0.20.0
-apscheduler==3.10.4
+# M.O.N.I.C.A. requirements
+telethon>=1.44.0
+gitpython>=3.1.52
+https://github.com/New-dev0/Telethon-Patch/archive/main.zip
+python-decouple>=3.8
+python-dotenv>=1.2.2
+telegraph>=2.2.0
+enhancer>=0.3.4
+requests>=2.34.2
+aiohttp>=3.14.1
+catbox-uploader>=2.9
+cloudscraper>=1.2.71
+groq>=0.30.0
+localdb.json
+
+# Optional voice-chat streaming (enabled by VCBOT=true)
+py-tgcalls>=3.0.0

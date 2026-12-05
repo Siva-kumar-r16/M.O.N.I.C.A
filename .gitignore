@@ -1,47 +1,61 @@
-# Environment / secrets
 .env
+*.session-journal
+*.session
+build
+test*
+*.mp3
+*.webm
+*.webp
+*.mp4
+*.tgs
+*.txt
+!requirements.txt
+!resources/colorlist.txt
+!resources/startup/optional-requirements.txt
+!addons/addons.txt
+/*.jpg
+/*.png
+/*.mp4
+*.log
+target/npmlist.json
+package-lock.json
+monica.json
+resources/extras/thumbnail.jpg
+resources/auth/
+
+# Directories
+__pycache__/
+venv/
+node_modules/
+glitch_me/
+src/glitch-me
+.idea/
+.vscode/
+temp/
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+.settings/
+*.swf
+*.air
+*.ipa
+*.apk
+
+# temporary files
+*.raw
+
+fly.toml
+
+# M.O.N.I.C.A. / secrets & local data
 .env.*
 !.env.example
-
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-
-# Logs
-*.log
-logs/
-
-# Local databases
-*.db
-*.sqlite
-*.sqlite3
-
-# Telegram sessions / authentication
 *.session
 *.session-journal
-sessions/
-
-# Local data
-data/
-runtime/
-tmp/
-temp/
-
-# OS
+*.pyc
+*.db
+*.sqlite3
+localdb*
+resources/downloads/
+resources/auth/
 .DS_Store
-Thumbs.db
-
-# Secrets / credentials
-secrets/
-credentials/
