@@ -1,26 +1,42 @@
 {
-    "_note": "Edit this file to change what M.O.N.I.C.A. knows about the owner. Keep it factual: empty fields are treated as unknown and are never guessed. Lines starting with _ are ignored.",
-    "name": "Siva Kumar R",
-    "role": "Founder & CTO of Sparklance Solutions",
-    "education": "Computer Science Engineering student (third year)",
+    "_note": "Sample file. Replace with your own details. Edit what M.O.N.I.C.A. knows about the owner here.",
+    "name": "Your Name",
+    "role": "Your role, e.g. Student / Developer",
+    "education": "Your degree, year and college",
     "company": {
-        "name": "Sparklance Solutions",
-        "location": "Chennai",
-        "description": "Digital agency",
-        "services": ["UX design", "App development", "Web development", "Photo editing"],
+        "name": "Your Company",
+        "location": "City",
+        "description": "One-line description of the company",
+        "services": [
+            "Service 1",
+            "Service 2"
+        ],
         "team": [
-            {"name": "Sanjay Kumar M", "role": "CEO"},
-            {"name": "Sharan P", "role": "COO"},
-            {"name": "Shibu Kumar G K", "role": "CMO"}
+            {
+                "name": "Person 1",
+                "role": "Role"
+            },
+            {
+                "name": "Person 2",
+                "role": "Role"
+            }
         ]
     },
-    "skills": [],
-    "technologies": [],
-    "projects": [],
+    "skills": [
+        "Skill 1",
+        "Skill 2"
+    ],
+    "technologies": [
+        "Python",
+        "JavaScript"
+    ],
+    "projects": [
+        "Project name - short description"
+    ],
     "research": [],
     "achievements": [],
-    "portfolio": "https://sivakumars-portfolio.netlify.app/",
-    "github": "https://github.com/Siva-kumar-r16",
-    "linkedin": "",
+    "portfolio": "https://your-portfolio.example",
+    "github": "https://github.com/your-username",
+    "linkedin": "https://linkedin.com/in/your-username",
     "other_links": []
 }
