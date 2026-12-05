@@ -1,0 +1,26 @@
+{
+    "_note": "Edit this file to change what M.O.N.I.C.A. knows about the owner. Keep it factual: empty fields are treated as unknown and are never guessed. Lines starting with _ are ignored.",
+    "name": "Siva Kumar R",
+    "role": "Founder & CTO of Sparklance Solutions",
+    "education": "Computer Science Engineering student (third year)",
+    "company": {
+        "name": "Sparklance Solutions",
+        "location": "Chennai",
+        "description": "Digital agency",
+        "services": ["UX design", "App development", "Web development", "Photo editing"],
+        "team": [
+            {"name": "Sanjay Kumar M", "role": "CEO"},
+            {"name": "Sharan P", "role": "COO"},
+            {"name": "Shibu Kumar G K", "role": "CMO"}
+        ]
+    },
+    "skills": [],
+    "technologies": [],
+    "projects": [],
+    "research": [],
+    "achievements": [],
+    "portfolio": "https://sivakumars-portfolio.netlify.app/",
+    "github": "https://github.com/Siva-kumar-r16",
+    "linkedin": "",
+    "other_links": []
+}
